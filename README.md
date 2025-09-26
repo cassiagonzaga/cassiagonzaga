@@ -23,4 +23,4 @@
 
 ## 🌐 Conecta comigo
 - LinkedIn: https://www.linkedin.com/in/c%C3%A1ssia-gonzaga-0a69b868/  
-- ✉️ Email: cassiaferreira1987@hotmail.com
+- ✉️: cassiaferreira1987@hotmail.com
