@@ -2,7 +2,7 @@
 
 💻 **Engenheira Informática | Supervisora & Gestora de Informação**  
 📊 Experiência em **SQL, Telerik Reporting, criação de relatórios e análise de dados**  
-🌱 Atualmente a reforçar conhecimentos em **Power BI, ETL e Data Engineering**  
+🌱 Atualmente a reforçar conhecimentos em **Power BI, ETL**  
 
 ---
 
