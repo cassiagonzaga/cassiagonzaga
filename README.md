@@ -16,7 +16,7 @@
 ## 🛠️ Tecnologias & Ferramentas
 - **Linguagens:** SQL, HTML e CSS 
 - **Ferramentas BI:** Telerik Reporting, Power BI (aprendizado em progresso)  
-- **ETL & Data:** SSIS, Azure Data Factory (em estudo)  
+- **ETL & Data:** (em estudo)  
 - **Outros:** Git, Docker, Visual Studio e VSCode  
 
 ---
